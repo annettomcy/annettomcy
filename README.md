@@ -2,7 +2,7 @@
   <img width="100%" src="sakura_banner.png" alt="Sakura header">
 </p>
 
-# Hello World, I am Annet 👋
+# Heya 👋
 I'm a passionate developer who likes to craft digital experiences. Between commits, I'm probably down a rabbit hole of CSS tricks I'll definitely use 'someday' 🐰
 
 ### <img src="sakura-full.svg" width="20" align="center" alt="sakura">About Me :
