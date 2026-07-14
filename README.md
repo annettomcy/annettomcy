@@ -8,7 +8,8 @@ I'm a passionate developer who likes to craft digital experiences. Between commi
 ### <img src="sakura-full.svg" width="20" align="center" alt="sakura">About Me :
 
 Like a shonen protagonist, I'm always pushing beyond my limits! 🌟
-Always excited to connect with fellow developers and lead initiatives that bring people together.
+
+🤝 Always excited to connect with fellow developers and lead initiatives that bring people together.
 
 Let's build something amazing together! ✨
 
